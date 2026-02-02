@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Shanbhag | Pure Veg Restaurant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fafafa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #2e7d32;
+      color: #fff;
+      padding: 16px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    header p {
+      margin: 6px 0 0;
+      font-size: 1rem;
+    }
+    section {
+      padding: 20px 14px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .highlight {
+      background: #e8f5e9;
+      border-left: 5px solid #2e7d32;
+      padding: 16px;
+      margin-bottom: 24px;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 8px;
+      font-size: 1.4rem;
+    }
+    ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .menu-card {
+      background: #fff;
+      padding: 16px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #1b5e20;
+      color: #fff;
+      text-align: center;
+      padding: 16px;
+      margin-top: 32px;
+      font-size: 0.9rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #fff;
+      color: #2e7d32;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    .cta {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .cta a {
+      text-decoration: none;
+      background: #2e7d32;
+      color: #fff;
+      padding: 12px;
+      text-align: center;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+    .cta a.secondary {
+      background: #ffffff;
+      color: #2e7d32;
+      border: 2px solid #2e7d32;
+    }/* Tablet & Desktop */
+@media (min-width: 768px) {
+  header h1 { font-size: 2.2rem; }
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Hotel Shanbhag</h1>
+    <p>Pure Vegetarian Restaurant</p>
+    <div class="badge">🌱 Veg Food Only</div>
+  </header>  <section>
+    <div class="highlight">
+      <h2>Welcome to Hotel Shanbhag</h2>
+      <p>
+        Hotel Shanbhag proudly serves <strong>100% vegetarian food</strong>, prepared with
+        quality ingredients and authentic taste. We focus on hygiene, affordability,
+        and delicious flavors that make you feel at home.
+      </p>
+    </div><h2>⏰ Working Hours</h2>
+<p><strong>Morning 10:30 AM to 11:30 AM</strong></p>
+
+<h2>🍽️ Our Menu Categories</h2>
+<div class="menu-grid">
+  <div class="menu-card">
+    <h3>Chinese</h3>
+    <ul>
+      <li>Veg Fried Rice</li>
+      <li>Veg Noodles</li>
+      <li>Gobi Manchurian</li>
+      <li>Paneer Chilli</li>
+    </ul>
+  </div>
+
+  <div class="menu-card">
+    <h3>North Indian</h3>
+    <ul>
+      <li>Paneer Butter Masala</li>
+      <li>Dal Fry / Dal Tadka</li>
+      <li>Roti & Butter Naan</li>
+      <li>Jeera Rice</li>
+    </ul>
+  </div>
+
+  <div class="menu-card">
+    <h3>Nati Style</h3>
+    <ul>
+      <li>Traditional Veg Curries</li>
+      <li>Local Style Palya</li>
+      <li>Rice & Sambar</li>
+      <li>Authentic Karnataka Taste</li>
+    </ul>
+  </div>
+
+  <div class="menu-card">
+    <h3>Continental</h3>
+    <ul>
+      <li>Veg Pasta</li>
+      <li>Veg Sandwich</li>
+      <li>French Fries</li>
+      <li>Salads</li>
+    </ul>
+  </div>
+</div>
+
+<h2>📍 Location</h2>
+<p>
+  <strong>Hotel Shanbhag</strong><br />
+  Mundgod, Karnataka
+</p>
+<p>
+  Easy to reach, comfortable seating, and a calm family-friendly atmosphere.
+</p>
+
+  </section>  <footer>
+    <p>© 2026 Hotel Shanbhag, Mundgod</p>
+    <p>Pure Veg • Quality Food • Honest Taste</p>
+  </footer></body>
+</html>
